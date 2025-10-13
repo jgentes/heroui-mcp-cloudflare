@@ -33,22 +33,6 @@ This MCP server gives AI assistants instant access to HeroUI's 50+ React compone
 - **Media**: Image, Avatar
 - **And more**: 50+ components total
 
-## 💻 Local Development
-
-```bash
-# Install dependencies
-npm install
-
-# Run locally
-npm run dev
-
-# Type check
-npm run type-check
-
-# Deploy to Cloudflare
-npm run deploy
-```
-
 ## 🔌 Installation
 
 ### Option 1: Quick Start (if you don't want to deploy to Cloudflare or run your own locally)
@@ -62,7 +46,7 @@ claude mcp add heroui npx mcp-remote https://heroui-mcp-cloudflare.jgentes.worke
 
 **Cursor:**
 
-[![Install in Cursor](https://img.shields.io/badge/Install_in-Cursor-000000?style=for-the-badge&logo=cursor)](cursor://mcp/install?name=heroui&command=npx&args=mcp-remote,https://heroui-mcp-cloudflare.jgentes.workers.dev/sse)
+[Install in Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=heroui&config=eyJtY3BTZXJ2ZXJzIjp7Imhlcm91aSI6eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyJtY3AtcmVtb3RlIiwiaHR0cHM6Ly9oZXJvdWktbWNwLWNsb3VkZmxhcmUuamdlbnRlcy53b3JrZXJzLmRldi9zc2UiXX19fQ==)
 
 Click the button above or manually add to your Cursor settings:
 
