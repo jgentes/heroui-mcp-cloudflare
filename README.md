@@ -49,13 +49,22 @@ npm run type-check
 npm run deploy
 ```
 
-## 🔌 Connect to Claude Code
+## 🔌 Installation
 
-After deploying, connect your MCP server to Claude Code using [mcp-remote](https://www.npmjs.com/package/mcp-remote):
+### Option 1: Quick Start (if you don't want to deploy to Cloudflare or run your own locally)
 
-1. Open Claude Code settings
-2. Go to Settings > Developer > Edit Config
-3. Add this configuration:
+Use the public HeroUI MCP server to get started immediately:
+
+**Claude Code:**
+```bash
+claude mcp add heroui npx mcp-remote https://heroui-mcp-cloudflare.jgentes.workers.dev/sse
+```
+
+**Cursor:**
+
+[![Install in Cursor](https://img.shields.io/badge/Install_in-Cursor-000000?style=for-the-badge&logo=cursor)](cursor://mcp/install?name=heroui&command=npx&args=mcp-remote,https://heroui-mcp-cloudflare.jgentes.workers.dev/sse)
+
+Click the button above or manually add to your Cursor settings:
 
 ```json
 {
@@ -64,17 +73,61 @@ After deploying, connect your MCP server to Claude Code using [mcp-remote](https
       "command": "npx",
       "args": [
         "mcp-remote",
-        "https://heroui-mcp.<your-account>.workers.dev/sse"
+        "https://heroui-mcp-cloudflare.jgentes.workers.dev/sse"
       ]
     }
   }
 }
 ```
 
-4. Restart Claude Code
+### Option 2: Deploy Your Own
 
-You can also test locally during development:
+Deploy your own instance to Cloudflare Workers:
 
+1. Click the "Deploy to Cloudflare Workers" button at the top
+2. After deployment, your MCP will be available at: `https://heroui-mcp-cloudflare.<your-account>.workers.dev/sse`
+3. Connect to Claude Code:
+
+```bash
+claude mcp add heroui npx mcp-remote https://heroui-mcp-cloudflare.<your-account>.workers.dev/sse
+```
+
+Or manually edit your config:
+
+```json
+{
+  "mcpServers": {
+    "heroui": {
+      "command": "npx",
+      "args": [
+        "mcp-remote",
+        "https://heroui-mcp-cloudflare.<your-account>.workers.dev/sse"
+      ]
+    }
+  }
+}
+```
+
+### Option 3: Local Server
+
+For running using the Wrangler CLI:
+
+```bash
+# Install dependencies
+npm install
+
+# Run locally (starts on http://localhost:8787)
+npm run dev
+```
+
+Connect to your local instance:
+
+**Claude Code:**
+```bash
+claude mcp add heroui npx mcp-remote http://localhost:8787/sse
+```
+
+**Manual config:**
 ```json
 {
   "mcpServers": {
@@ -88,14 +141,6 @@ You can also test locally during development:
   }
 }
 ```
-
-## 🎮 Connect to Cloudflare AI Playground
-
-Test your MCP server in the Cloudflare AI Playground:
-
-1. Go to https://playground.ai.cloudflare.com/
-2. Enter your deployed MCP server URL: `https://heroui-mcp.<your-account>.workers.dev/sse`
-3. Start using HeroUI tools directly from the playground!
 
 ## 🛠️ How It Works
 
