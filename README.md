@@ -51,7 +51,7 @@ claude mcp add heroui npx mcp-remote https://heroui-mcp-cloudflare.jgentes.worke
 To install the HeroUI MCP Server in Cursor, copy and paste the following link into your browser's address bar:
 
 ```
-cursor://anysphere.cursor-deeplink/mcp/install?name=heroui&config=eyJoZXJvdWkiOnsiY29tbWFuZCI6Im5weCIsImFyZ3MiOlsibWNwLXJlbW90ZSIsImh0dHBzOi8vaGVyb3VpLW1jcC1jbG91ZGZsYXJlLmpnZW50ZXMud29ya2Vycy5kZXYvc3NlIl19fQ==
+cursor://anysphere.cursor-deeplink/mcp/install?name=heroui&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyJtY3AtcmVtb3RlIiwiaHR0cHM6Ly9oZXJvdWktbWNwLWNsb3VkZmxhcmUuamdlbnRlcy53b3JrZXJzLmRldi9zc2UiXX0=
 ```
 
 Or manually add to your Cursor settings:
