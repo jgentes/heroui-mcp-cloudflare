@@ -46,7 +46,7 @@ claude mcp add heroui npx mcp-remote https://heroui-mcp-cloudflare.jgentes.worke
 
 **Cursor:**
 
-[Install in Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=heroui&config=eyJtY3BTZXJ2ZXJzIjp7Imhlcm91aSI6eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyJtY3AtcmVtb3RlIiwiaHR0cHM6Ly9oZXJvdWktbWNwLWNsb3VkZmxhcmUuamdlbnRlcy53b3JrZXJzLmRldi9zc2UiXX19fQ==)
+[![Install in Cursor](https://img.shields.io/badge/Install_in-Cursor-000000?style=for-the-badge&logo=cursor)](cursor://anysphere.cursor-deeplink/mcp/install?name=heroui&config=eyJtY3BTZXJ2ZXJzIjp7Imhlcm91aSI6eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyJtY3AtcmVtb3RlIiwiaHR0cHM6Ly9oZXJvdWktbWNwLWNsb3VkZmxhcmUuamdlbnRlcy53b3JrZXJzLmRldi9zc2UiXX19fQ==)
 
 Click the button above or manually add to your Cursor settings:
 
