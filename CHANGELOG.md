@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0 (2025-10-13)
+
+### Features
+
+* add release-it for version management ([064dc93](https://github.com/jgentes/heroui-mcp-cloudflare/commit/064dc93cfec642c6f0a6509a65f207e8f6b970b7))
+
 All notable changes to this project will be documented in this file.
 
 ## [1.0.0] - 2025-10-12
