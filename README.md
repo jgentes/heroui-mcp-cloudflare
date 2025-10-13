@@ -173,6 +173,38 @@ To modify the MCP server, edit `src/index.ts`:
 - Modify search categories in `COMPONENT_MAP`
 - Add more slot definitions in `SLOTS_INFO`
 
+## 📦 Versioning & Releases
+
+This project uses [release-it](https://github.com/release-it/release-it) with conventional changelog for versioning.
+
+### For Maintainers
+
+To create a new release:
+
+```bash
+npm run release
+```
+
+This will:
+1. Prompt you to select version bump (patch/minor/major)
+2. Update package.json version
+3. Generate/update CHANGELOG.md from commit messages
+4. Create a git tag
+5. Push changes to GitHub
+6. Create a GitHub release
+
+### Commit Message Format
+
+Use [Conventional Commits](https://www.conventionalcommits.org/) format for automatic changelog generation:
+
+- `feat: add new component tool` - New features (minor version bump)
+- `fix: correct slot parsing` - Bug fixes (patch version bump)
+- `docs: update installation guide` - Documentation changes
+- `chore: update dependencies` - Maintenance tasks
+- `BREAKING CHANGE:` in commit body - Breaking changes (major version bump)
+
+See [CHANGELOG.md](./CHANGELOG.md) for release history.
+
 ## 📄 License
 
 MIT

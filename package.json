@@ -1,6 +1,6 @@
 {
 	"name": "heroui-mcp-cloudflare",
-	"version": "0.0.0",
+	"version": "1.0.0",
 	"private": true,
 	"scripts": {
 		"deploy": "wrangler deploy",
@@ -9,7 +9,8 @@
 		"lint:fix": "biome lint --fix",
 		"start": "wrangler dev",
 		"cf-typegen": "wrangler types",
-		"type-check": "tsc --noEmit"
+		"type-check": "tsc --noEmit",
+		"release": "release-it"
 	},
 	"dependencies": {
 		"@modelcontextprotocol/sdk": "1.19.1",
@@ -18,6 +19,8 @@
 	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.2.5",
+		"@release-it/conventional-changelog": "^10.0.1",
+		"release-it": "^19.0.5",
 		"typescript": "5.9.3",
 		"wrangler": "^4.42.0"
 	}
