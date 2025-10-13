@@ -1,0 +1,14 @@
+{
+	"permissions": {
+		"allow": [
+			"WebFetch(domain:www.heroui.com)",
+			"Bash(npm run type-check:*)",
+			"Bash(npm install)",
+			"Bash(npm run lint:*)",
+			"Bash(git add:*)",
+			"Bash(git commit -m)"
+		],
+		"deny": [],
+		"ask": []
+	}
+}
